@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Reader"
+  short_description: "Read content from any web page"
+  default_prompt: "Read this web page and tell me what's on it:"

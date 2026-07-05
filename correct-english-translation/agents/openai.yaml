@@ -1,0 +1,4 @@
+interface:
+  display_name: "英语翻译解析"
+  short_description: "生成复习速览和详细解析两个英语翻译批改Markdown"
+  default_prompt: "使用 $correct-english-translation 读取翻译.md 中的英文原文和中文译文，生成复习速览 Markdown 与详细解析 Markdown。"

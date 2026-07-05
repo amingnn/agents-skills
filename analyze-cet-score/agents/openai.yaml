@@ -1,0 +1,4 @@
+interface:
+  display_name: "CET 成绩分析"
+  short_description: "基于官方常模百分位表生成四六级成绩图文报告并绘制分布位置图"
+  default_prompt: "Use $analyze-cet-score 分析我的四级总分 520，并生成百分位图文报告。"

@@ -1,0 +1,11 @@
+.DS_Store
+.repo-backups/
+
+# Runtime/generated files
+**/__pycache__/
+*.py[cod]
+**/output/
+
+# Codex/system-provided skill cache. Keep this machine-local.
+.system/
+codex-primary-runtime/

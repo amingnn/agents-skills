@@ -1,0 +1,6 @@
+interface:
+  display_name: "Sync Memory"
+  short_description: "Restore memory and local history after switches"
+  default_prompt: "Use $sync-memory to run a one-time after-switch recovery: restore shared development memory and inspect local Codex history visibility."
+policy:
+  allow_implicit_invocation: true
