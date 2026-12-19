@@ -10,49 +10,33 @@
 
 ## Skills
 
+当前根目录启用的技能为空，按需再新增或从归档目录恢复。
+
+低频或阶段性使用的个人技能保存在 `.archive/` 中；由于它是隐藏目录，agent 默认不会扫描加载，可保留在仓库中同步且不占用上下文。
+
 ```text
 Agent Skills
-├── Superpowers Workflow
-│   ├── using-superpowers
-│   ├── brainstorming
-│   ├── writing-plans
-│   ├── executing-plans
-│   ├── subagent-driven-development
-│   ├── test-driven-development
-│   ├── systematic-debugging
-│   ├── verification-before-completion
-│   ├── requesting-code-review
-│   ├── receiving-code-review
-│   ├── dispatching-parallel-agents
-│   ├── using-git-worktrees
-│   └── finishing-a-development-branch
-├── Research & Web
-│   ├── agent-reach
-│   ├── web-reader
-│   └── defuddle
-├── GitHub & Review
-│   ├── gh-address-comments
-│   ├── gh-fix-ci
-│   └── security-best-practices
-├── Personal Skills
-│   ├── analyze-cet-score
-│   ├── correct-english-translation
-│   ├── sync-memory
-│   └── caveman
-└── Obsidian / Docs / Utilities
-    ├── obsidian-cli
-    ├── obsidian-markdown
-    ├── obsidian-bases
-    ├── json-canvas
-    ├── figma
-    ├── imagegen
-    └── writing-skills
+└── .archive/
+    ├── analyze-cet-score
+    └── correct-english-translation
 ```
 
-实际仓库目录保持平铺：每个一级目录都是一个可被 agent 发现的 skill，目录内的 `SKILL.md` 是技能入口。
+启用的技能放在仓库根目录并保持平铺，目录内的 `SKILL.md` 是技能入口：
 
 ```text
 ~/.agents/skills/<skill-name>/SKILL.md
+```
+
+启用或归档技能：
+
+```bash
+cd ~/.agents/skills
+
+# 启用
+mv .archive/<skill-name> .
+
+# 归档
+mv <skill-name> .archive/
 ```
 
 ## 安装
