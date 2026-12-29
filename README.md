@@ -10,7 +10,17 @@
 
 ## Skills
 
-当前根目录启用的技能为空，按需再新增或从归档目录恢复。
+当前启用的技能来自 [Matt Pocock 的 skills 仓库](https://github.com/mattpocock/skills/tree/558baad362af1352fb24c7998d758ba15ed8d581)，保留[原作者的 MIT 许可证](LICENSE.mattpocock)。
+
+| 技能 | 用途 |
+| --- | --- |
+| [grill-with-docs](grill-with-docs/SKILL.md) | 澄清需求，维护术语表和架构决策记录 |
+| [to-spec](to-spec/SKILL.md) | 将讨论整理为规格说明，发布到项目指定的任务跟踪系统 |
+| [diagnosing-bugs](diagnosing-bugs/SKILL.md) | 复现并定位缺陷，验证修复 |
+| [improve-codebase-architecture](improve-codebase-architecture/SKILL.md) | 分析项目架构，生成改进报告 |
+| [retro](retro/SKILL.md) | 复盘开发过程，改进协作和工具配置 |
+
+上述技能还会调用 [grilling](grilling/SKILL.md)、[domain-modeling](domain-modeling/SKILL.md)、[codebase-design](codebase-design/SKILL.md) 和 [writing-for-agents](writing-for-agents/SKILL.md)。
 
 低频或阶段性使用的个人技能保存在 `.archive/` 中；由于它是隐藏目录，agent 默认不会扫描加载，可保留在仓库中同步且不占用上下文。
 
